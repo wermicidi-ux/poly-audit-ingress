@@ -1,0 +1,9 @@
+.env
+*.env
+*.agekey
+*.pem
+*.db
+*.sqlite
+decrypted/
+work/
+spool/
