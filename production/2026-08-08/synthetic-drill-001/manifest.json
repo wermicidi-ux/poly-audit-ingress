@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-08T04:00:00Z",
+  "release": "v2.0.2",
+  "commit_sha": "fe15435f58e8ae06ea82cb7b5e84302785071704",
+  "evidence_class": "DAILY",
+  "encryption": "age-x25519",
+  "auditor_key_id": "auditor-us-20260808",
+  "ciphertext_file": "evidence.age",
+  "ciphertext_sha256": "14dd08d89597a72c43d4421da1b5b25a7f871ad97384a669deef60090018a5e0"
+}
